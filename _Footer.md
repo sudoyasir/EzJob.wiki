@@ -7,6 +7,6 @@
 
 *Built with ❤️ by Yasir - Transforming job searches one application at a time.*
 
-**[🏠 Wiki Home](Home.md)** | **[🚀 Getting Started](Getting-Started.md)** | **[📊 Features Overview](Project-Overview.md)**
+**[🏠 Wiki Home](https://github.com/sudoyasir/EzJob/wiki)** | **[🚀 Getting Started](Getting-Started.md)** | **[📊 Features Overview](Project-Overview.md)**
 
 </div>
