@@ -10,7 +10,7 @@ EzJob is pre-configured for Netlify deployment with included `netlify.toml` conf
 
 #### One-Click Deploy
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/yourusername/ezjob)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/sudoyasir/ezjob)
 
 #### Manual Deployment
 
